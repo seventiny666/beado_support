@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beado - Terms of Service</title>
+    <style>
+        :root {
+            --bg: #F2ECE2;
+            --primary: #C8421F;
+            --secondary: #8B4F0F;
+            --text: #2A1F17;
+            --text-light: #6B5B4F;
+            --card: #FFFFFF;
+            --border: #D4C9B8;
+            --green: #4A8B3A;
+            --red: #C8421F;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC", "Noto Sans SC", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            min-height: 100vh;
+        }
+        .nav {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 20px 24px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nav a {
+            font-size: 14px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .nav a:hover { text-decoration: underline; }
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 24px 24px 60px;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+        .updated {
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 24px;
+        }
+        .summary {
+            background: var(--card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            padding: 18px 20px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        .summary strong { color: var(--text); }
+        section {
+            margin-bottom: 24px;
+        }
+        h2 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+        p {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 8px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 8px 0 0;
+        }
+        li {
+            font-size: 14px;
+            color: var(--text-light);
+            padding: 4px 0 4px 24px;
+            position: relative;
+        }
+        li.check::before {
+            content: "\2713";
+            position: absolute;
+            left: 0;
+            color: var(--green);
+            font-weight: 700;
+        }
+        li.cross::before {
+            content: "\00d7";
+            position: absolute;
+            left: 0;
+            color: var(--red);
+            font-weight: 700;
+            font-size: 16px;
+        }
+        .contact-box {
+            background: var(--card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            padding: 16px 20px;
+            margin-top: 8px;
+        }
+        .contact-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 0;
+            font-size: 14px;
+        }
+        .contact-label { color: var(--text-light); }
+        .contact-value { color: var(--text); font-family: SF Mono, monospace; font-size: 13px; }
+        .lang-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            background: var(--card);
+            z-index: 100;
+        }
+        .lang-btn {
+            padding: 6px 14px;
+            border: none;
+            background: transparent;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+        [data-lang="en"] { display: none; }
+        body.lang-en [data-lang="en"] { display: block; }
+        body.lang-en [data-lang="zh"] { display: none; }
+    </style>
+</head>
+<body>
+    <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('zh')">中文</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+    <div class="nav">
+        <a href="../">&#8592; <span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+    </div>
+    <div class="container">
+        <h1>
+            <span data-lang="zh">服务条款</span>
+            <span data-lang="en">Terms of Service</span>
+        </h1>
+        <div class="updated">
+            <span data-lang="zh">App：Beado</span>
+            <span data-lang="en">App: Beado</span>
+            &#183;
+            <span data-lang="zh">最后更新：2026 年 8 月</span>
+            <span data-lang="en">Last updated: August 2026</span>
+        </div>
+
+        <div class="summary">
+            <span data-lang="zh"><strong>Beado 是一款拼豆图纸转换工具。</strong>本服务条款规定了您使用本 App 时享有的权利和需要遵守的规则。使用本 App 即表示您同意以下条款。</span>
+            <span data-lang="en"><strong>Beado is a bead pattern converter.</strong> These Terms of Service govern your use of this App and the rules you agree to follow. By using this App, you agree to these terms.</span>
+        </div>
+
+        <section>
+            <h2><span data-lang="zh">1. 欢迎使用 Beado</span><span data-lang="en">1. Welcome to Beado</span></h2>
+            <p><span data-lang="zh">欢迎使用 Beado（以下简称「本 App」）。通过下载、安装或使用本 App，您同意受本服务条款的约束。</span><span data-lang="en">Welcome to Beado (referred to as "this App"). By downloading, installing, or using this App, you agree to be bound by these Terms of Service.</span></p>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">2. 应用许可</span><span data-lang="en">2. App License</span></h2>
+            <p><span data-lang="zh">我们授予您在个人设备上使用本 App 的有限的、非独占的、不可转让的许可。您不得：</span><span data-lang="en">We grant you a limited, non-exclusive, non-transferable license to use this App on your personal devices. You may not:</span></p>
+            <ul>
+                <li class="cross"><span data-lang="zh">复制、修改或基于本 App 创建衍生作品</span><span data-lang="en">Copy, modify, or create derivative works based on this App</span></li>
+                <li class="cross"><span data-lang="zh">对本 App 进行反向工程、反编译或试图获取源代码</span><span data-lang="en">Reverse engineer, decompile, or attempt to obtain the source code of this App</span></li>
+                <li class="cross"><span data-lang="zh">将本 App 用于任何商业目的</span><span data-lang="en">Use this App for any commercial purpose</span></li>
+                <li class="cross"><span data-lang="zh">试图获取对本 App 的未授权访问</span><span data-lang="en">Attempt to gain unauthorized access to this App</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">3. 用户责任</span><span data-lang="en">3. User Responsibilities</span></h2>
+            <p><span data-lang="zh">您同意：</span><span data-lang="en">You agree to:</span></p>
+            <ul>
+                <li class="check"><span data-lang="zh">遵守所有适用的法律法规</span><span data-lang="en">Comply with all applicable laws and regulations</span></li>
+                <li class="check"><span data-lang="zh">不将本 App 用于任何非法或有害活动</span><span data-lang="en">Not use this App for any illegal or harmful activities</span></li>
+                <li class="check"><span data-lang="zh">不骚扰、威胁或伤害他人</span><span data-lang="en">Not harass, threaten, or harm others</span></li>
+                <li class="check"><span data-lang="zh">对使用本 App 期间的行为负责</span><span data-lang="en">Be responsible for your actions while using this App</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">4. 订阅条款</span><span data-lang="en">4. Subscription Terms</span></h2>
+            <p><span data-lang="zh">如果您选择订阅 Pro 版本：</span><span data-lang="en">If you subscribe to the Pro version:</span></p>
+            <ul>
+                <li class="check"><span data-lang="zh">订阅由 Apple App Store 处理</span><span data-lang="en">Subscriptions are processed by Apple App Store</span></li>
+                <li class="check"><span data-lang="zh">费用将从您的 iTunes 账户扣除</span><span data-lang="en">Charges will be billed to your iTunes account</span></li>
+                <li class="check"><span data-lang="zh">当前周期结束前自动续订</span><span data-lang="en">Auto-renews before the end of the current period</span></li>
+                <li class="check"><span data-lang="zh">您可以随时在 iOS 设置中取消订阅</span><span data-lang="en">You can cancel anytime in iOS Settings</span></li>
+                <li class="check"><span data-lang="zh">试用期内取消不会产生费用</span><span data-lang="en">Canceling during a trial period incurs no charge</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">5. 免责声明</span><span data-lang="en">5. Disclaimer</span></h2>
+            <p><span data-lang="zh">本 App 按「原样」提供，不附带任何明示或暗示的保证。我们不保证：</span><span data-lang="en">This App is provided "as is" without any express or implied warranties. We do not warrant that:</span></p>
+            <ul>
+                <li class="cross"><span data-lang="zh">App 不会中断或无错误地运行</span><span data-lang="en">The App will run without interruption or errors</span></li>
+                <li class="cross"><span data-lang="zh">App 中的任何缺陷都将被纠正</span><span data-lang="en">Any defects in the App will be corrected</span></li>
+                <li class="cross"><span data-lang="zh">App 将与所有设备兼容</span><span data-lang="en">The App will be compatible with all devices</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">6. 责任限制</span><span data-lang="en">6. Limitation of Liability</span></h2>
+            <p><span data-lang="zh">在任何情况下，我们均不对因使用或无法使用本 App 而产生的任何间接、附带、特殊或后果性损害承担责任。</span><span data-lang="en">In no event shall we be liable for any indirect, incidental, special, or consequential damages arising from the use or inability to use this App.</span></p>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">7. 知识产权</span><span data-lang="en">7. Intellectual Property</span></h2>
+            <p><span data-lang="zh">本 App 中的所有内容，包括但不限于文字、图形、徽标、图像和软件，均为我们或我们内容提供商的财产，受版权和其他知识产权法保护。</span><span data-lang="en">All content in this App, including but not limited to text, graphics, logos, images, and software, is the property of us or our content providers, protected by copyright and other intellectual property laws.</span></p>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">8. 条款修改</span><span data-lang="en">8. Changes to These Terms</span></h2>
+            <p><span data-lang="zh">我们保留随时修改本条款的权利。任何修改都将发布在此页面，并更新「最后更新」日期。继续使用本 App 即表示接受修改后的条款。</span><span data-lang="en">We reserve the right to modify these terms at any time. Any changes will be posted on this page with an updated "Last Updated" date. Continued use of the App constitutes acceptance of the revised terms.</span></p>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">9. 终止</span><span data-lang="en">9. Termination</span></h2>
+            <p><span data-lang="zh">如果您违反本条款，我们可能会终止或暂停您对本 App 的访问。</span><span data-lang="en">If you violate these terms, we may terminate or suspend your access to this App.</span></p>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">10. 适用法律</span><span data-lang="en">10. Governing Law</span></h2>
+            <p><span data-lang="zh">本条款受中华人民共和国法律管辖。</span><span data-lang="en">These terms are governed by the laws of the People's Republic of China.</span></p>
+        </section>
+
+        <section>
+            <h2><span data-lang="zh">11. 联系我们</span><span data-lang="en">11. Contact Us</span></h2>
+            <p><span data-lang="zh">如果您对本服务条款有任何疑问，请通过以下方式联系我们：</span><span data-lang="en">If you have any questions about these Terms of Service, please contact us:</span></p>
+            <div class="contact-box">
+                <div class="contact-row">
+                    <span class="contact-label"><span data-lang="zh">邮箱</span><span data-lang="en">Email</span></span>
+                    <span class="contact-value">seventiny007@126.com</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            document.body.className = lang === 'en' ? 'lang-en' : '';
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.textContent.trim() === (lang === 'en' ? 'EN' : '中文'));
+            });
+            localStorage.setItem('beado-lang', lang);
+        }
+        const saved = localStorage.getItem('beado-lang') || 'zh';
+        setLang(saved);
+    </script>
+</body>
+</html>
