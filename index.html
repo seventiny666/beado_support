@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beado Support</title>
+    <style>
+        :root {
+            --bg: #F2ECE2;
+            --primary: #C8421F;
+            --secondary: #8B4F0F;
+            --text: #2A1F17;
+            --text-light: #6B5B4F;
+            --card: #FFFFFF;
+            --border: #D4C9B8;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC", "Noto Sans SC", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 640px;
+            width: 100%;
+            padding: 60px 24px 40px;
+        }
+        .logo {
+            width: 88px;
+            height: 88px;
+            border-radius: 20px;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        .app-name {
+            font-size: 26px;
+            font-weight: 700;
+            text-align: center;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+        .app-desc {
+            font-size: 14px;
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 40px;
+        }
+        .card {
+            background: var(--card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .card a {
+            display: flex;
+            align-items: center;
+            padding: 18px 20px;
+            text-decoration: none;
+            color: var(--text);
+            font-size: 15px;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+        .card a:hover { background: rgba(200, 66, 31, 0.05); }
+        .card a:active { background: rgba(200, 66, 31, 0.1); }
+        .card .icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 14px;
+            font-size: 16px;
+            color: white;
+            flex-shrink: 0;
+        }
+        .icon-privacy { background: var(--secondary); }
+        .icon-terms { background: var(--primary); }
+        .card .arrow {
+            margin-left: auto;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+        .contact {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        .contact a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .contact a:hover { text-decoration: underline; }
+        .lang-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            background: var(--card);
+        }
+        .lang-btn {
+            padding: 6px 14px;
+            border: none;
+            background: transparent;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+        [data-lang="en"] { display: none; }
+        body.lang-en [data-lang="en"] { display: block; }
+        body.lang-en [data-lang="zh"] { display: none; }
+    </style>
+</head>
+<body>
+    <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('zh')">中文</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+    <div class="container">
+        <img src="logo.png" alt="Beado" class="logo" onerror="this.style.display='none'">
+        <div class="app-name">Beado</div>
+        <div class="app-desc">
+            <span data-lang="zh">拼豆图纸转换工具</span>
+            <span data-lang="en">Bead Pattern Converter</span>
+        </div>
+
+        <div class="card">
+            <a href="privacy/">
+                <div class="icon icon-privacy">&#128274;</div>
+                <span data-lang="zh">隐私政策</span>
+                <span data-lang="en">Privacy Policy</span>
+                <span class="arrow">&#8250;</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="terms/">
+                <div class="icon icon-terms">&#128221;</div>
+                <span data-lang="zh">服务条款</span>
+                <span data-lang="en">Terms of Service</span>
+                <span class="arrow">&#8250;</span>
+            </a>
+        </div>
+
+        <div class="contact">
+            <span data-lang="zh">联系邮箱：&#10;</span>
+            <span data-lang="en">Email: </span>
+            <a href="mailto:seventiny007@126.com">seventiny007@126.com</a>
+        </div>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            document.body.className = lang === 'en' ? 'lang-en' : '';
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.textContent.trim() === (lang === 'en' ? 'EN' : '中文'));
+            });
+            localStorage.setItem('beado-lang', lang);
+        }
+        const saved = localStorage.getItem('beado-lang') || 'zh';
+        setLang(saved);
+    </script>
+</body>
+</html>
